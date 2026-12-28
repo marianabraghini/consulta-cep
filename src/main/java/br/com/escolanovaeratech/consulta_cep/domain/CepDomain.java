@@ -40,6 +40,26 @@ public class CepDomain {
     private String ddd;
     private String siafi;
 
+    public CepDomain () {
+
+    }
+
+    public CepDomain(String cep, String logradouro, String complemento, String unidade, String bairro, String localidade, String uf, String estado, String regiao, String ibge, String gia, String ddd, String siafi) {
+        this.cep = cep;
+        this.logradouro = logradouro;
+        this.complemento = complemento;
+        this.unidade = unidade;
+        this.bairro = bairro;
+        this.localidade = localidade;
+        this.uf = uf;
+        this.estado = estado;
+        this.regiao = regiao;
+        this.ibge = ibge;
+        this.gia = gia;
+        this.ddd = ddd;
+        this.siafi = siafi;
+    }
+
 //PASSO 5: CRIAR OS GETTERS E SETTERS
 public String getCep() {
     return cep;
