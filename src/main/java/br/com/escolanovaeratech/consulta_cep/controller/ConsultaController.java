@@ -39,14 +39,14 @@ import org.springframework.web.client.RestClient;
 import br.com.escolanovaeratech.consulta_cep.domain.CepDomain;
 
 @RestController
-@RequestMapping
+@RequestMapping("/api/cep/")
 public class ConsultaController {
 
     // Cliente HTTP para realizar requisições ao ViaCEP
     private final RestClient restClient = RestClient.create();
 
     // Requisição GET para consultar o CEP
-    @GetMapping("/{cep}")
+    @GetMapping("{cep}")
     public CepDomain consultaCep(@PathVariable("cep") String cep) {
 
         String url = String.format(
